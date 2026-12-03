@@ -36,4 +36,4 @@ SQL · Data modeling · Data entry
 
 ## Team
 
-João Pedro Coelho, Kaique Munhoz, Théo Seraphim and Yuri Nicolav · Professor: Renan Trevisoli Doria
+João Pedro Coelho, Kaique Munhoz and Théo Seraphim · Professor: Renan Trevisoli Doria

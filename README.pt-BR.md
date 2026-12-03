@@ -36,4 +36,4 @@ SQL · Modelagem de dados · Entrada de dados
 
 ## Equipe
 
-João Pedro Coelho, Kaique Munhoz, Théo Seraphim e Yuri Nicolav · Professor: Renan Trevisoli Doria
+João Pedro Coelho, Kaique Munhoz e Théo Seraphim · Professor: Renan Trevisoli Doria
